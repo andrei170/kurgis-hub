@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Kevin F. Kurgis | Kurgis &amp; Associates x AG1 Consulting</title>
+<meta name="description" content="A private 60-second audit for Kevin F. Kurgis: your site is strong, but AI answer engines cannot cite you because there is no Attorney schema. A sample page that fixes it, and the plan.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kurgis &amp; Associates x AG1 Consulting">
+<meta property="og:description" content="Your site is good. But when someone asks ChatGPT for the best injury lawyer in Columbus, it cannot name you. Here is the fix.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2311161f'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='28' font-weight='700' fill='%23d6ac5e' text-anchor='middle'%3EAG1%3C/text%3E%3C/svg%3E">
+<style>
+  :root{--navy:#1a2233;--navy-2:#232d42;--navy-deep:#11161f;--gold:#b8893a;--gold-2:#d6ac5e;--gold-soft:#f5ecdb;--ink:#1c2330;--paper:#ffffff;--paper-2:#f4f2ee;--muted:#5c6470;--line:#e2ddd4}
+  *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.68;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:'Sora',sans-serif;letter-spacing:-.5px;line-height:1.14;font-weight:700}
+  a{color:inherit;text-decoration:none}img{max-width:100%;display:block;height:auto}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+  .btn{display:inline-block;background:var(--gold);color:#fff;font-family:'Sora',sans-serif;font-weight:700;font-size:15px;padding:15px 30px;border-radius:8px;letter-spacing:.2px;transition:transform .15s,background .2s}
+  .btn:hover{background:var(--gold-2);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border:2px solid var(--gold-2);color:var(--gold-2)}
+  .btn-ghost:hover{background:var(--gold-2);color:#fff}
+  .kick{color:var(--gold-2);font-family:'Sora';font-weight:700;letter-spacing:2.6px;text-transform:uppercase;font-size:13px;display:block;margin-bottom:12px}
+
+  .top{background:var(--navy-deep);border-bottom:3px solid var(--gold)}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+  .ag{font-family:'Sora';color:#fff;font-size:20px;letter-spacing:.4px}.ag b{color:var(--gold-2)}
+  .top .for{color:#828b99;font-size:12px;letter-spacing:.6px}.top .for b{color:#cbd2dc}
+
+  .hero{background:linear-gradient(125deg,var(--navy-deep) 0%,var(--navy) 58%,var(--navy-2) 100%);color:#fff;padding:74px 0 66px;position:relative;overflow:hidden}
+  .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 84% 20%,rgba(184,137,58,.22),transparent 46%);pointer-events:none}
+  .hero .wrap{position:relative}
+  .hero h1{font-size:clamp(32px,5vw,52px);max-width:840px}.hero h1 .am{color:var(--gold-2)}
+  .hero p{color:#cbd2dc;font-size:18px;max-width:680px;margin:20px 0 14px}
+  .warm{font-size:14.5px;color:#cbd2dc;background:rgba(184,137,58,.1);border:1px solid var(--gold);border-radius:8px;padding:13px 16px;display:inline-block;margin-bottom:24px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+
+  section{padding:64px 0}.tint{background:var(--paper-2)}
+  h2.big{font-size:clamp(26px,3.6vw,40px);color:var(--navy);margin-bottom:8px}
+  .lead{color:var(--muted);font-size:17px;max-width:740px}
+
+  .point{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:26px 28px;margin-top:22px}
+  .point h3{font-size:21px;color:var(--navy);margin-bottom:8px}
+  .point p{color:#3d4654;font-size:15.5px}
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+  .mini{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px}
+  .mini b{display:block;font-family:'Sora';color:var(--navy);font-size:16px;margin-bottom:6px}
+  .mini span{font-size:14px;color:var(--muted)}
+  @media(max-width:760px){.twocol{grid-template-columns:1fr}}
+
+  .proof{background:var(--navy-deep);color:#fff;border-radius:14px;padding:34px;margin-top:24px;border:1px solid rgba(184,137,58,.4)}
+  .proof .kick{color:var(--gold-2)}
+  .proof h3{color:#fff;font-size:22px;margin-bottom:14px}
+  .proof .q{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:8px;padding:14px 18px;font-family:ui-monospace,monospace;font-size:14px;color:#e3c388;margin:14px 0}
+  .proof p{color:#c1c8d2;font-size:15px;margin-bottom:10px}
+  .proof .res{color:#fff;font-weight:600}
+
+  .demo .frame{margin-top:24px;border-radius:12px;overflow:hidden;border:1px solid #cfc7ba;box-shadow:0 24px 60px rgba(26,34,51,.18)}
+  .demo .bar{display:flex;align-items:center;gap:8px;background:var(--navy-deep);padding:11px 16px}
+  .demo .bar .d{width:11px;height:11px;border-radius:50%;display:inline-block}
+  .demo .bar .r{background:#ff5f56}.demo .bar .y{background:#ffbd2e}.demo .bar .g{background:#27c93f}
+  .demo .bar .u{margin-left:10px;color:#828b99;font-size:12px;font-family:ui-monospace,monospace}
+  .demo iframe{width:100%;height:580px;border:0;display:block;background:#fff}
+  .demo .row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:20px}
+  @media(max-width:760px){.demo iframe{height:440px}}
+
+  .score{width:100%;border-collapse:collapse;margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .score th,.score td{padding:14px 16px;text-align:left;font-size:14.5px;border-bottom:1px solid var(--line)}
+  .score th{background:var(--navy);color:#fff;font-family:'Sora';letter-spacing:.4px;font-weight:500}
+  .score td:first-child{font-weight:600;color:var(--navy)}
+  .grade{font-family:'Sora';font-weight:700;padding:3px 11px;border-radius:5px;font-size:13px}
+  .g-f{background:#fbeae8;color:#c0392b}.g-c{background:#fdf3e3;color:#b9821f}.g-b{background:#eef6ff;color:#2a6cb0}.g-a{background:#e7f6ec;color:#1f7a47}
+  .score tr:last-child td{border-bottom:0}
+
+  .phases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+  .phase{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:22px 20px}
+  .phase .n{font-family:'Sora';color:var(--gold);letter-spacing:1px;text-transform:uppercase;font-size:13px;margin-bottom:8px}
+  .phase b{display:block;font-family:'Sora';color:var(--navy);font-size:15px;margin-bottom:7px}
+  .phase p{font-size:13.5px;color:var(--muted)}
+  @media(max-width:760px){.phases{grid-template-columns:1fr}}
+
+  .about{background:var(--navy)}
+  .about .wrap{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
+  .about h2{color:#fff;font-size:clamp(24px,3.2vw,34px);margin-bottom:12px}
+  .about p{color:#c1c8d2;font-size:16px;margin-bottom:12px}
+  .about .stats{display:flex;gap:28px;flex-wrap:wrap;margin-top:14px}
+  .about .stats b{font-family:'Sora';color:var(--gold-2);font-size:22px;display:block}
+  .about .stats span{font-size:12.5px;color:#aab2bf}
+  .about .card{background:rgba(184,137,58,.08);border:1px solid var(--gold);border-radius:12px;padding:26px}
+  .about .links{margin-top:14px;display:flex;gap:16px;flex-wrap:wrap}.about .links a{color:var(--gold-2);font-size:13.5px}
+  @media(max-width:760px){.about .wrap{grid-template-columns:1fr;gap:24px}}
+
+  .final{background:var(--navy-deep);color:#fff;text-align:center}
+  .final h2{color:#fff;font-size:clamp(26px,4vw,42px);max-width:700px;margin:0 auto 14px}.final h2 .am{color:var(--gold-2)}
+  .final p{color:#c1c8d2;font-size:17px;max-width:580px;margin:0 auto 24px}
+  .sign{margin-top:28px;color:#aab2bf;font-size:15px}.sign b{color:#fff}
+  footer{background:#0b0f16;color:#6d7684;padding:28px 0;font-size:12px;text-align:center}
+  footer .wrap{max-width:880px}
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><a href="https://andrei170.github.io/ag1/" target="_blank" rel="noopener" class="ag">AG<b>1</b> Consulting</a><div class="for">PREPARED FOR <b>Kevin F. Kurgis</b></div></div></div>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="kick">Private 60-Second Audit</span>
+    <h1>Mr. Kurgis, your office called me <span class="am">after my car accident.</span></h1>
+    <p>So I did what I do for a living and spent 60 seconds on your website. First thing I will say: it is good. Modern, fast, mobile-friendly, the 614-GOT-HURT line wired to call. Most firms I look at are not this clean. But I found one gap that is costing you the cases you cannot see, and I built you a sample page that fixes it.</p>
+    <div class="warm">Your associate reached out to Lorenzo Goodrum after his crash. He is my business partner. That is the exact client your site is built for, which is why I looked closely.</div>
+    <div class="hero-cta">
+      <a href="https://calendly.com/ag-copy/call-with-andrei" target="_blank" rel="noopener" class="btn">Book a 15-Minute Call</a>
+      <a href="#demo" class="btn btn-ghost">See the Fixed Sample</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kick reveal">The Finding</span>
+    <h2 class="big reveal">Your site is built for people. It is invisible to the AI engines.</h2>
+    <p class="lead reveal">Your website looks great to a human visitor. But there is no Attorney or LegalService schema in the markup, and no FAQPage structured data. In plain terms: nothing in machine-readable form tells ChatGPT, Perplexity, or Google's AI Overview that Kevin F. Kurgis is a Columbus personal injury lawyer. So when someone asks an AI engine to name one, you cannot be cited, because you never told the machine you exist.</p>
+    <div class="point reveal">
+      <h3>Picture the client your office calls</h3>
+      <p>Someone gets rear-ended near downtown, gets home sore, and does not open ten blue links anymore. They ask ChatGPT or Google's AI Overview, "who is the best personal injury lawyer in Columbus?" The engine answers in one synthesized paragraph and names two or three firms. Increasingly, that one answer is the whole search. If your firm is not in machine-readable form, you are not in that answer, no matter how good the site looks to a person.</p>
+    </div>
+    <div class="twocol">
+      <div class="mini reveal"><b>This is not a rebuild</b><span>Your site is strong. This is a one-to-two-week structured-data and content layer added on top of what you already have. We do not touch the design you paid for.</span></div>
+      <div class="mini reveal"><b>The gap is specific and fixable</b><span>Attorney plus LegalService schema, FAQPage structured data, answer-first content, and clean name-address-phone consistency so the engines can read and trust you.</span></div>
+    </div>
+
+    <div class="proof reveal">
+      <span class="kick">The Proof of the Gap</span>
+      <h3>Try it yourself, right now</h3>
+      <p>Open ChatGPT, Perplexity, or Google and ask the question a real injured person asks:</p>
+      <div class="q">"who is the best personal injury lawyer in Columbus, Ohio?"</div>
+      <p class="res">Watch which firms it names. Then watch it not name Kurgis &amp; Associates.</p>
+      <p style="margin-top:12px">That is not a reflection of your reputation. Those engines read structured data and aggregator listicles to decide who is in the answer. Right now your markup gives them nothing to read about you, so the answer forms without you, while firms with less experience get named. That is the gap in one sentence.</p>
+    </div>
+  </div>
+</section>
+
+<section id="demo" class="tint demo">
+  <div class="wrap">
+    <span class="kick reveal">So I Built One</span>
+    <h2 class="big reveal">A page the AI engines can actually read and cite</h2>
+    <p class="lead reveal">Built only from your real details: attorney Kevin F. Kurgis, the 614-GOT-HURT number, (614) 468-4878, the 100 S 4th St address, your real practice areas, and your real "you deserve attorneys who care" positioning. Nothing invented, no fake reviews, no dollar verdicts. What is added is the machine-readable layer: rich Attorney and LegalService schema, FAQPage structured data, and answer-first content blocks an engine can quote. View the page source and you will see it. This is live.</p>
+    <div class="frame reveal">
+      <div class="bar"><span class="d r"></span><span class="d y"></span><span class="d g"></span><span class="u">andrei170.github.io/kurgis-landing</span></div>
+      <iframe src="https://andrei170.github.io/kurgis-landing/" title="Kurgis &amp; Associates sample optimized page" loading="lazy"></iframe>
+    </div>
+    <div class="row reveal"><a href="https://andrei170.github.io/kurgis-landing/" target="_blank" rel="noopener" class="btn">Open the Full Sample</a><span style="color:var(--muted);font-size:14px">Open it, then view source. The schema and answer-first blocks are the whole difference.</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kick reveal">The Audit</span>
+    <h2 class="big reveal">Your site is strong. One layer is the F.</h2>
+    <p class="lead reveal">This is the opposite of most audits I send. Your website and your reputation are already working. The gap is purely in how machines read you, and it is the channel that increasingly decides who gets the call.</p>
+    <table class="score reveal">
+      <tr><th>Area</th><th>Today</th><th>Target</th><th>The one-line read</th></tr>
+      <tr><td>Website / UX</td><td><span class="grade g-a">A</span></td><td><span class="grade g-a">A</span></td><td>Modern, fast, mobile-friendly. Genuinely well built. Leave it alone.</td></tr>
+      <tr><td>Click-to-call / mobile</td><td><span class="grade g-a">A-</span></td><td><span class="grade g-a">A</span></td><td>614-GOT-HURT is wired to tap-to-call. Exactly right for injured visitors.</td></tr>
+      <tr><td>Brand / positioning</td><td><span class="grade g-b">B+</span></td><td><span class="grade g-a">A</span></td><td>Clear, human, community-focused. The 200+ reviews back it up.</td></tr>
+      <tr><td>AEO / structured data</td><td><span class="grade g-f">F</span></td><td><span class="grade g-a">A</span></td><td>No Attorney schema, no FAQPage. AI engines cannot cite a firm they cannot read.</td></tr>
+      <tr><td>Answer-first content</td><td><span class="grade g-c">C</span></td><td><span class="grade g-a">A</span></td><td>Good FAQ topics, but written for browsing, not for an engine to quote.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <span class="kick reveal">The Plan</span>
+    <h2 class="big reveal">A one-to-two-week add-on, not a rebuild</h2>
+    <div class="phases">
+      <div class="phase reveal"><span class="n">Phase 1</span><b>Make you readable</b><p>Add Attorney and LegalService schema plus FAQPage structured data to your existing pages. Your name, the 614-GOT-HURT number, the address, the practice areas, all in machine-readable form. Week one.</p></div>
+      <div class="phase reveal"><span class="n">Phase 2</span><b>Make you quotable</b><p>Reshape your real FAQ topics into answer-first blocks, each opening with a clean one-to-two-sentence answer an AI engine can lift verbatim. Surface your 200+ reviews where they reinforce the entity.</p></div>
+      <div class="phase reveal"><span class="n">Phase 3</span><b>Make you trusted</b><p>Lock your name, address, and phone to one exact format everywhere, and reinforce the directories the engines read, so the consensus they build includes you.</p></div>
+    </div>
+    <p class="lead reveal" style="margin-top:22px"><b style="color:var(--navy)">You already have the reputation and the reviews.</b> The work is making the machines that answer "who is the best injury lawyer in Columbus" able to read it, so they say your name.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kick reveal">A Note on Compliance</span>
+    <h2 class="big reveal">Nothing here crosses a line</h2>
+    <p class="lead reveal">Kurgis &amp; Associates is a law firm, so nothing in the sample or the plan promises a result, implies a win, or invents a verdict, settlement, or review. The "free case review" framing is standard and compliant. Where results or reviews are referenced, the page carries the standard line: past results do not guarantee a similar outcome, and every case depends on its own facts. The sample footer carries an attorney-advertising disclosure. This work is purely about structured data, content, and AI visibility. We never write fake reviews; we make the real ones you have earned machine-readable.</p>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kick">Who Built This</span>
+      <h2>We're Andrei and Lorenzo.</h2>
+      <p>We run AG1 Consulting as co-founders. Andrei builds the full engine that gets a firm found and cited: schema, search, AI visibility, and conversion. Lorenzo runs partnerships, and your office calling him after his crash is exactly why this audit exists.</p>
+      <p>We built that sample page before reaching out. That is how we work, hands-on and fast.</p>
+      <div class="stats"><div><b>Full-stack</b><span>Schema, SEO, AEO</span></div><div><b>AI-first</b><span>Built to get cited</span></div><div><b>Direct</b><span>You work with both of us</span></div></div>
+    </div>
+    <div class="card reveal">
+      <div class="ag" style="font-size:24px">AG<b>1</b> Consulting</div>
+      <p style="color:#c1c8d2;font-size:14.5px;margin-top:10px">We turn a strong firm into the name the AI engines say first.</p>
+      <div class="links"><a href="https://andrei170.github.io/ag1/" target="_blank" rel="noopener">Website</a><a href="https://www.instagram.com/andre.g1/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">Let's get you <span class="am">in the AI answer.</span></h2>
+    <p class="reveal">15 minutes. I will run the ChatGPT query live so you see the gap, walk you through the fixed sample, and lay out the one-to-two-week plan. If it is not a fit, you keep the audit and the sample.</p>
+    <a href="https://calendly.com/ag-copy/call-with-andrei" target="_blank" rel="noopener" class="btn reveal">Book a 15-Minute Call</a>
+    <div class="sign reveal">Talk soon,<br><b>Andrei Givero &amp; Lorenzo Goodrum</b> &middot; Co-founders, AG1 Consulting<br><a href="mailto:andreigivero@gmail.com" style="color:var(--gold-2)">andreigivero@gmail.com</a></div>
+  </div>
+</section>
+
+<footer><div class="wrap">This is attorney advertising prepared for review and is not legal advice. Private sample design prepared by AG1 Consulting (Andrei Givero &amp; Lorenzo Goodrum, Co-founders), not authorized by Kurgis &amp; Associates, pending review. No result is promised; past results do not guarantee a similar outcome. &copy; 2026 AG1 Consulting.</div></footer>
+
+<script>
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+</script>
+</body>
+</html>
